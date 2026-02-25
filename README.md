@@ -185,11 +185,6 @@ All actions occur in real-time.
 - Smartphone-PT
 - 2950 Switches
 
----
 
-## 👨‍💻 Authors
-
-Antony Joy Ukken  
-Computer Networks Project (CIA - 3)
 
 ---
